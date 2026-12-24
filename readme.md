@@ -1,6 +1,6 @@
-# REO
+# ZoltR
 
-Reo is a modern, multipurpose Discord bot featuring a seamless web dashboard, comprehensive server security, advanced music playback, and automated community management tools.
+ZoltR is a modern, multipurpose Discord bot featuring a seamless web dashboard, comprehensive server security, advanced music playback, and automated community management tools.
 
 ## Showcase
 
@@ -66,7 +66,7 @@ PREFIX=""
 
 SHARD_COUNT=""
 
-BOT_NAME="Reo"
+BOT_NAME="ZoltR"
 
 # Web / API Hosting
 WEB_HOST="0.0.0.0"
@@ -136,4 +136,4 @@ Login with Discord, choose a server you manage, and configure it from the dashbo
 
 MIT License
 
-Copyright (c) 2026 Codex Development
+Copyright (c) 2026 guideservice-fun
