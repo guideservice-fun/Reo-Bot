@@ -5,7 +5,7 @@ from fastapi.responses import RedirectResponse
 from reo.surface.routes import dashboard, generate, transcript
 from reo.surface.runtime import bind_bot
 
-app = FastAPI(title="REO Surface", version="3.0.0")
+app = FastAPI(title="ZoltR Dashboard", version="3.0.0")
 
 app.add_middleware(
     CORSMiddleware,
