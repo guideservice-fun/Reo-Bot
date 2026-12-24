@@ -356,12 +356,12 @@ def _render_layout(
   <title>{_escape(title)}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {{
       --bg: #0B0D12;
-      --panel: rgba(11, 6, 7, 0.92);
-      --panel-2: rgba(7, 2, 4, 0.98);
+      --panel: rgba(13, 17, 24, 0.94);
+      --panel-2: rgba(10, 14, 21, 0.98);
       --line: rgba(255, 255, 255, 0.08);
       --line-strong: rgba(255, 255, 255, 0.14);
       --text: #F4F8FC;
@@ -388,16 +388,16 @@ def _render_layout(
       border-radius: 4px;
     }}
     ::-webkit-scrollbar-thumb:hover {{
-      background: rgba(255, 80, 103, 0.8);
+      background: rgba(17, 171, 235, 0.8);
     }}
     body {{
       margin: 0;
       min-height: 100vh;
       color: var(--text);
-      font-family: "Manrope", sans-serif;
+      font-family: "Inter", sans-serif;
       background:
-        radial-gradient(circle at top left, rgba(255, 80, 103, 0.16), transparent 24%),
-        radial-gradient(circle at top right, rgba(143, 20, 41, 0.16), transparent 24%),
+        radial-gradient(circle at top left, rgba(17, 171, 235, 0.14), transparent 24%),
+        radial-gradient(circle at top right, rgba(8, 127, 175, 0.12), transparent 24%),
         linear-gradient(180deg, #080A10 0%, #10131B 46%, #0B0D12 100%);
       background-attachment: fixed;
     }}
@@ -420,7 +420,7 @@ def _render_layout(
       overflow: hidden;
       background:
         linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01)),
-        linear-gradient(180deg, rgba(10, 4, 6, 0.9), rgba(5, 2, 3, 0.9));
+        linear-gradient(180deg, rgba(10, 14, 21, 0.92), rgba(7, 10, 16, 0.94));
       box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
       backdrop-filter: blur(18px) saturate(120%);
     }}
@@ -431,7 +431,7 @@ def _render_layout(
       gap: 14px;
       padding: 18px 22px;
       border-bottom: 1px solid var(--line);
-      background: rgba(16, 8, 10, 0.72);
+      background: rgba(12, 18, 26, 0.78);
       backdrop-filter: blur(12px);
       position: sticky;
       top: 0;
