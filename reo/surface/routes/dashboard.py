@@ -359,15 +359,15 @@ def _render_layout(
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {{
-      --bg: #060203;
+      --bg: #0B0D12;
       --panel: rgba(11, 6, 7, 0.92);
       --panel-2: rgba(7, 2, 4, 0.98);
       --line: rgba(255, 255, 255, 0.08);
       --line-strong: rgba(255, 255, 255, 0.14);
-      --text: #fff4f5;
-      --muted: #b69499;
-      --brand: #ff5067;
-      --brand-2: #8f1429;
+      --text: #F4F8FC;
+      --muted: #9AA8B8;
+      --brand: #11ABEB;
+      --brand-2: #087FAF;
       --shadow: 0 28px 80px rgba(0, 0, 0, 0.42);
     }}
     * {{
@@ -398,7 +398,7 @@ def _render_layout(
       background:
         radial-gradient(circle at top left, rgba(255, 80, 103, 0.16), transparent 24%),
         radial-gradient(circle at top right, rgba(143, 20, 41, 0.16), transparent 24%),
-        linear-gradient(180deg, #030102 0%, #080304 46%, #050203 100%);
+        linear-gradient(180deg, #080A10 0%, #10131B 46%, #0B0D12 100%);
       background-attachment: fixed;
     }}
     body::before {{
@@ -523,7 +523,7 @@ def _render_layout(
       border-radius: 14px;
       border: 1px solid rgba(255, 80, 103, 0.24);
       background: rgba(255, 80, 103, 0.1);
-      color: #ffe3e7;
+      color: #D9F5FF;
       box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03);
     }}
     .guild-strip, .tabs {{
@@ -557,11 +557,11 @@ def _render_layout(
     }}
     .guild-pill.active, .tab.active {{
       background: rgba(255, 80, 103, 0.14);
-      border-color: rgba(255, 80, 103, 0.28);
+      border-color: rgba(17, 171, 235, 0.28);
       box-shadow: inset 0 0 0 1px rgba(255, 80, 103, 0.24);
     }}
     .primary-btn, .save-btn {{
-      color: #fff8f9;
+      color: #FFFFFF;
       background: linear-gradient(135deg, var(--brand), var(--brand-2));
       border-color: rgba(255,255,255,0.08);
       box-shadow: 0 12px 24px rgba(143, 20, 41, 0.22);
@@ -672,7 +672,7 @@ def _render_layout(
       transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
     }}
     input:focus, select:focus, textarea:focus {{
-      border-color: rgba(255, 80, 103, 0.4);
+      border-color: rgba(17, 171, 235, 0.4);
       box-shadow: 0 0 0 3px rgba(255, 80, 103, 0.12);
     }}
     textarea {{
@@ -738,7 +738,7 @@ def _render_layout(
     }}
     .danger-btn {{
       background: rgba(251,113,133,0.15);
-      border-color: rgba(251,113,133,0.24);
+      border-color: rgba(17,171,235,0.24);
     }}
     .ok-btn {{
       background: rgba(52,211,153,0.15);
@@ -767,13 +767,13 @@ def _render_layout(
     .meter-fill, .chart-fill {{
       height: 100%;
       border-radius: inherit;
-      background: linear-gradient(90deg, var(--brand), #ff8796);
+      background: linear-gradient(90deg, var(--brand), #5DD6FF);
     }}
     .meter-track.green .meter-fill, .chart-bar.green .chart-fill {{
       background: linear-gradient(90deg, #34d399, #10b981);
     }}
     .meter-track.blue .meter-fill, .chart-bar.blue .chart-fill {{
-      background: linear-gradient(90deg, #ff5067, #d22645);
+      background: linear-gradient(90deg, #11ABEB, #087FAF);
     }}
     .meter-track.amber .meter-fill, .chart-bar.amber .chart-fill {{
       background: linear-gradient(90deg, #fbbf24, #f59e0b);
@@ -892,7 +892,7 @@ def _render_layout(
   <div class="frame">
     <header class="topbar">
       <div class="brand">
-        <strong>REO</strong>
+        <strong>ZoltR</strong>
         <span>Dashboard</span>
       </div>
       {account}
@@ -1020,7 +1020,7 @@ def _render_login(notice: str | None = None) -> str:
       </article>
     </section>
     """
-    return _render_layout(title="REO Login", body=body, session=None, notice=notice)
+    return _render_layout(title="ZoltR Login", body=body, session=None, notice=notice)
 
 
 def _render_guild_picker(session: dict[str, Any], guilds: list[dict[str, Any]], notice: str | None = None) -> str:
@@ -1055,7 +1055,7 @@ def _render_guild_picker(session: dict[str, Any], guilds: list[dict[str, Any]], 
       </div>
     </section>
     """
-    return _render_layout(title="REO Guilds", body=body, session=session, guilds=guilds, notice=notice)
+    return _render_layout(title="ZoltR Guilds", body=body, session=session, guilds=guilds, notice=notice)
 
 
 def _overview_metrics(current_guild: dict[str, Any], state: dict[str, Any], bot_guild) -> dict[str, int]:
@@ -1165,7 +1165,7 @@ def _render_overview(session: dict[str, Any], guilds: list[dict[str, Any]], curr
     </section>
     """
     return _render_layout(
-        title=f"REO Overview - {current_guild['name']}",
+        title=f"ZoltR Overview - {current_guild['name']}",
         body=body,
         session=session,
         guilds=guilds,
@@ -1218,7 +1218,7 @@ def _render_security(session: dict[str, Any], guilds: list[dict[str, Any]], curr
       </form>
     </section>
     """
-    return _render_layout(title=f"REO Security - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="security", notice=notice)
+    return _render_layout(title=f"ZoltR Security - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="security", notice=notice)
 
 
 def _render_moderation(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], state: dict[str, Any], notice: str | None = None) -> str:
@@ -1262,7 +1262,7 @@ def _render_moderation(session: dict[str, Any], guilds: list[dict[str, Any]], cu
       </form>
     </section>
     """
-    return _render_layout(title=f"REO Moderation - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="moderation", notice=notice)
+    return _render_layout(title=f"ZoltR Moderation - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="moderation", notice=notice)
 
 
 def _render_music(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], bot_guild, state: dict[str, Any], notice: str | None = None) -> str:
@@ -1322,7 +1322,7 @@ def _render_music(session: dict[str, Any], guilds: list[dict[str, Any]], current
       </section>
     </section>
     """
-    return _render_layout(title=f"REO Music - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="music", notice=notice)
+    return _render_layout(title=f"ZoltR Music - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="music", notice=notice)
 
 
 def _render_commands(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], state: dict[str, Any], notice: str | None = None) -> str:
@@ -1358,7 +1358,7 @@ def _render_commands(session: dict[str, Any], guilds: list[dict[str, Any]], curr
       </div>
     </section>
     """
-    return _render_layout(title=f"REO Commands - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="commands", notice=notice)
+    return _render_layout(title=f"ZoltR Commands - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="commands", notice=notice)
 
 
 def _render_logs(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], notice: str | None = None) -> str:
@@ -1372,7 +1372,7 @@ def _render_logs(session: dict[str, Any], guilds: list[dict[str, Any]], current_
       </section>
     </section>
     """
-    return _render_layout(title=f"REO Logs - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="logs", notice=notice)
+    return _render_layout(title=f"ZoltR Logs - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="logs", notice=notice)
 
 
 def _render_giveaways(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], state: dict[str, Any], notice: str | None = None) -> str:
@@ -1402,7 +1402,7 @@ def _render_giveaways(session: dict[str, Any], guilds: list[dict[str, Any]], cur
       {chart}
     </section>
     """
-    return _render_layout(title=f"REO Giveaways - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="giveaways", notice=notice)
+    return _render_layout(title=f"ZoltR Giveaways - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="giveaways", notice=notice)
 
 
 def _render_tickets(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], state: dict[str, Any], notice: str | None = None) -> str:
@@ -1446,7 +1446,7 @@ def _render_tickets(session: dict[str, Any], guilds: list[dict[str, Any]], curre
       {_chart_block("Ticket flow", [("Open tickets", open_tickets, "amber"), ("Module limit", int(module.get('ticket_limit', 1) or 1), "blue")])}
     </section>
     """
-    return _render_layout(title=f"REO Tickets - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="tickets", notice=notice)
+    return _render_layout(title=f"ZoltR Tickets - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="tickets", notice=notice)
 
 
 def _render_welcomer(session: dict[str, Any], guilds: list[dict[str, Any]], current_guild: dict[str, Any], state: dict[str, Any], notice: str | None = None) -> str:
@@ -1488,7 +1488,7 @@ def _render_welcomer(session: dict[str, Any], guilds: list[dict[str, Any]], curr
       </form>
     </section>
     """
-    return _render_layout(title=f"REO Welcomer - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="welcomer", notice=notice)
+    return _render_layout(title=f"ZoltR Welcomer - {current_guild['name']}", body=body, session=session, guilds=guilds, current_guild=current_guild, active_tab="welcomer", notice=notice)
 
 
 def _oauth_authorize_url() -> str:
