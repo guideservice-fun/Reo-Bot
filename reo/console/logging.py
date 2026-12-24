@@ -33,8 +33,8 @@ class Logger:
             f"{Fore.CYAN}| "
             f"{Fore.WHITE}{Style.BRIGHT}Name: ZoltR"
             f"{' ' * 14}"
-            f"{Fore.LIGHTBLACK_EX}Credits"
-            f"{Fore.WHITE}: CodeX Development"
+            f"{Fore.LIGHTBLACK_EX}Brand"
+            f"{Fore.WHITE}: ZoltR"
             f"{' ' * 10}{Fore.CYAN}|"
         )
         print(f"{Fore.CYAN}+{'-' * 78}+{Style.RESET_ALL}\n")
