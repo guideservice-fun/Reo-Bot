@@ -24,14 +24,14 @@ class Logger:
 
     def banner(self):
         try:
-            art = pyfiglet.figlet_format("REO", font="slant")
+            art = pyfiglet.figlet_format("ZOLTR", font="slant")
         except Exception:
-            art = "REO"
+            art = "ZOLTR"
         print(f"{Fore.LIGHTWHITE_EX}{Style.BRIGHT}{art}{Style.RESET_ALL}")
-        print(f"{Fore.CYAN}+{'-' * 78}+")
+        print(f"{Fore.LIGHTCYAN_EX}+{'-' * 78}+")
         print(
             f"{Fore.CYAN}| "
-            f"{Fore.WHITE}{Style.BRIGHT}Name: Reo"
+            f"{Fore.WHITE}{Style.BRIGHT}Name: ZoltR"
             f"{' ' * 14}"
             f"{Fore.LIGHTBLACK_EX}Credits"
             f"{Fore.WHITE}: CodeX Development"
